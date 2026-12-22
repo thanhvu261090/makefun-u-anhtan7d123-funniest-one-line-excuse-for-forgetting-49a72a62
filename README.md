@@ -4,13 +4,16 @@
 
 # Funniest One-Line Excuse for Forgetting to Reply
 
-A one-sentence excuse for a late reply, written by `main.py` to `entry.txt`
-in `$MAKEFUN_OUTPUT_DIR` (default `/output`) and printed to stdout.
+A standalone one-sentence excuse for forgetting to reply to a text.
+`main.py` (stdlib only) writes the sentence to `entry.txt` in
+`$MAKEFUN_OUTPUT_DIR` (default `/output`) and prints it to stdout.
+
+The excuse blames the sofa: it swallowed both the phone and the thought
+that was meant to become the reply.
 
 ## Run
 
 ```bash
-MAKEFUN_OUTPUT_DIR=/tmp/forgetting-reply-test python3 -P -s main.py
+MAKEFUN_OUTPUT_DIR=/tmp/forgetting-reply-test2 python3 -P -s main.py
+cat /tmp/forgetting-reply-test2/entry.txt
 ```
-
-The excuse: my imagination has read receipts but no send button.

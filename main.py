@@ -1,24 +1,21 @@
-"""Write the one-line forgetting-to-reply excuse to entry.txt and print it.
+"""Write a one-line excuse for forgetting to reply to a text.
 
-Stdlib only (os). Output directory comes from MAKEFUN_OUTPUT_DIR,
-defaulting to /output. The entry is one English sentence, under the
-200-character gate.
+Stdlib only. The entry is a single English sentence within the
+200-character gate; it is written to entry.txt in the directory named
+by MAKEFUN_OUTPUT_DIR (default /output) and printed to stdout.
 """
 
 import os
 
-ENTRY = (
-    "Sorry, I read your text, composed a perfect reply in my head, and my "
-    "brain filed it under 'sent' — apparently my imagination has read "
-    "receipts but no send button."
-)
+ENTRY = "I saw your message, put my phone down to think of something clever, and my sofa swallowed both the phone and the thought."
 
 
 def main():
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
-    with open(os.path.join(output_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+    output_path = os.path.join(output_dir, "entry.txt")
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write(ENTRY + "\n")
     print(ENTRY)
 
 
