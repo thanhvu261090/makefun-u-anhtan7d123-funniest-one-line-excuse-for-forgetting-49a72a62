@@ -1,13 +1,13 @@
 """Write a one-line excuse for forgetting to reply to a text.
 
-Stdlib only. The entry is a single English sentence within the
-200-character gate; it is written to entry.txt in the directory named
+Stdlib only. The entry is one standalone English sentence within the
+1-200 character gate; it is written to entry.txt in the directory named
 by MAKEFUN_OUTPUT_DIR (default /output) and printed to stdout.
 """
 
 import os
 
-ENTRY = "I saw your message, put my phone down to think of something clever, and my sofa swallowed both the phone and the thought."
+ENTRY = "I typed a brilliant reply in my head, hit send with my thumb on the pillow, and woke up three days later still proud of it."
 
 
 def main():
